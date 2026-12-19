@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>KisahKu — Undangan Digital</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="theme-color" content="#0F766E">
+  <meta name="description" content="KisahKu — undangan digital pernikahan, RSVP, dan buku tamu QR.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <script src="js/config.js"></script>
+  <script>
+    // Percepat muat pertama: mulai ambil data/hangatkan server SEBELUM app.js selesai diunduh & dijalankan.
+    (function () {
+      try {
+        var u = ((window.APP_CONFIG || {}).GAS_URL || '').trim();
+        if (!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(u) || /GANTI|XXXX/i.test(u)) return;
+        var q = new URLSearchParams(location.search), slug = (q.get('u') || '').trim().toLowerCase();
+        if (slug) {
+          window.__PRE = fetch(u, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, redirect: 'follow',
+            body: JSON.stringify({ action: 'public', token: '', payload: { slug: slug, kode: (q.get('to') || '').trim() } }) }).then(function (r) { return r.json(); });
+          window.__PRE.catch(function () {});
+        } else if (!localStorage.getItem('kk_token')) {
+          var t = +sessionStorage.getItem('kk_warm') || 0;
+          if (Date.now() - t > 240000) { sessionStorage.setItem('kk_warm', Date.now()); fetch(u + '?w=1', { mode: 'no-cors' }).catch(function () {}); }
+        }
+      } catch (e) { /* abaikan */ }
+    })();
+  </script>
+  <script>
+    // Terapkan tema tersimpan sebelum render pertama (tanpa kedip)
+    try { var t = localStorage.getItem('kk_theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Splash awal (hilang begitu data lokal / data tersisip siap) -->
+  <div id="splash" class="splash" role="status" aria-live="polite">
+    <div class="brand-logo" style="width:56px;height:56px;border-radius:16px">
+      <svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762"/></svg>
+    </div>
+    <div class="spinner" aria-hidden="true"></div>
+    <span class="muted small">Memuat KisahKu…</span>
+  </div>
+
+  <!-- ═══ VIEW 1: Undangan Tamu (publik) ═══ -->
+  <div id="view-invite" class="view inv" hidden></div>
+
+  <!-- ═══ VIEW 2: Login ═══ -->
+  <div id="view-login" class="view" hidden></div>
+
+  <!-- ═══ VIEW 3: Aplikasi (Klien & Admin) — semua halaman dimuat sekali, navigasi tampil/sembunyi ═══ -->
+  <div id="view-app" class="view" hidden>
+    <div class="app">
+      <aside class="sidebar" id="sidebar" aria-label="Menu utama"></aside>
+      <main class="main" id="main">
+        <header class="topbar" id="topbar"></header>
+        <div id="admin-banner"></div>
+        <!-- Halaman Klien -->
+        <section class="page" id="pg-dashboard" aria-label="Dashboard"></section>
+        <section class="page" id="pg-acara" aria-label="Data Acara"></section>
+        <section class="page" id="pg-galeri" aria-label="Galeri"></section>
+        <section class="page" id="pg-tamu" aria-label="Daftar Tamu"></section>
+        <section class="page" id="pg-bagikan" aria-label="Bagikan"></section>
+        <section class="page" id="pg-rsvp" aria-label="RSVP dan Ucapan"></section>
+        <section class="page" id="pg-bukutamu" aria-label="Buku Tamu"></section>
+        <section class="page" id="pg-amplop" aria-label="Amplop Digital"></section>
+        <section class="page" id="pg-petugas" aria-label="Akun Petugas"></section>
+        <section class="page" id="pg-laporan" aria-label="Laporan"></section>
+        <!-- Halaman Admin -->
+        <section class="page" id="pg-adm-home" aria-label="Ringkasan Bisnis"></section>
+        <section class="page" id="pg-adm-acara" aria-label="Daftar Acara"></section>
+        <section class="page" id="pg-adm-klien" aria-label="Akun Klien"></section>
+        <section class="page" id="pg-adm-tema" aria-label="Tema Undangan"></section>
+        <section class="page" id="pg-adm-migrasi" aria-label="Migrasi Data"></section>
+        <!-- Bersama -->
+        <section class="page" id="pg-pengaturan" aria-label="Pengaturan"></section>
+        <section class="page" id="pg-bantuan" aria-label="Bantuan"></section>
+      </main>
+    </div>
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Menu bawah"></nav>
+  </div>
+
+  <!-- ═══ VIEW 4: Mode Penerima Tamu (Petugas) ═══ -->
+  <div id="view-recv" class="view" hidden></div>
+
+  <!-- Lapisan global -->
+  <div id="modal-root"></div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <div id="tip" role="tooltip"></div>
+  <audio id="bgm" preload="none" loop></audio>
+
+  <script src="js/app.js?v=2.0.0"></script>
+</body>
+</html>
