@@ -2,7 +2,7 @@
 
 Undangan digital pernikahan dengan **frontend statis** (HTML/CSS/JS di GitHub Pages) dan **backend REST API** di Google Apps Script. Data tetap di Google Sheets + Google Drive milik akun Anda.
 
-Versi 2.0.0 · 10 sheet (sama dengan v1, data lama tetap bisa dipakai) · tanpa iframe, tanpa `google.script.run`
+Versi 2.1.0 · 10 sheet (sama dengan v1, data lama tetap bisa dipakai) · tanpa iframe, tanpa `google.script.run`
 
 ---
 
@@ -58,6 +58,13 @@ Tidak ada berkas `.gs` di dalam ZIP, dan memang tidak boleh ada.
 ### Memperbarui backend tanpa mengubah URL
 Setelah mengganti isi `Kode.gs`: **Deploy → Kelola deployment → ✏ → Versi: Versi baru → Deploy**. Jangan pilih "Deployment baru" karena itu menghasilkan URL baru.
 
+### Memperbarui dari v2.0.0 ke v2.1.0 (10 tema animasi, musik, gulir otomatis)
+1. **Backend**: ganti isi `Kode.gs` dengan yang baru (hapus semua isi lama, tempel yang baru, simpan). Lalu jalankan fungsi `setup` **sekali lagi** (aman, data tidak berubah). Ini menambah kolom `efek` pada sheet Tema dan 6 tema baru (total 10). Terakhir **Deploy → Kelola deployment → ✏ → Versi baru → Deploy**.
+2. **Frontend**: salin tiga berkas baru ke folder repo Anda: `index.html`, `css/style.css`, dan `js/app.js` (timpa yang lama). **Jangan menimpa `js/config.js`**, karena berisi URL `/exec` Anda. Lalu `git add .` → `git commit -m "v2.1.0"` → `git push`. Tekan **Ctrl+Shift+R** di browser.
+3. **Musik**: unggah ulang tidak diperlukan. Musik lama (tautan Drive) otomatis dimuat lewat API. Di menu **Data Acara** ada tombol **Uji putar**. Saran: MP3 ≤ 3 MB agar cepat terbuka di HP tamu (maks 8 MB).
+4. **Tema & animasi**: menu **Data Acara → Tema** (klien) atau **Tema Undangan** (admin). Tiap tema punya efek sendiri (daun, hati, bintang, debu emas, kupu-kupu, bokeh, kunang-kunang, sakura, gelembung, konfeti); admin bisa mengganti efek tiap tema.
+5. **Gulir otomatis**: setelah tamu menekan **Buka Undangan**, halaman bergulir pelan ke bawah. Sentuh layar atau gulir sendiri untuk berhenti. Pengguna yang mengaktifkan "kurangi gerakan" di perangkatnya tidak melihat animasi maupun gulir otomatis.
+
 ### Fungsi tambahan dari editor
 | Fungsi | Kegunaan |
 |---|---|
@@ -108,7 +115,7 @@ Setelah mengganti isi `Kode.gs`: **Deploy → Kelola deployment → ✏ → Vers
    ```bash
    git init
    git add .
-   git commit -m "KisahKu v2.0.0"
+   git commit -m "KisahKu v2.1.0"
    git branch -M main
    git remote add origin https://github.com/USERNAME/kisahku.git
    git push -u origin main
@@ -183,6 +190,8 @@ Spreadsheet dan folder Drive v1 tetap dipakai. Ada dua jalur:
 | Tampilan tanpa gaya (teks polos) | Struktur folder rata. Pastikan ada folder `css/` dan `js/` di repo |
 | `Password authentication is not supported` | Pakai Personal Access Token (B3 langkah 4) |
 | Buka pertama terasa 1–3 detik | Wajar untuk Apps Script saat "dingin". Aplikasi menghangatkan server saat halaman dibuka; aktifkan `pasangKeepWarm` bila perlu |
+| Musik tidak bunyi | (1) Pastikan backend sudah v2.1.0 dan diperbarui lewat **Versi baru**. (2) Di Data Acara tekan **Uji putar**. (3) Berkas harus MP3 ≤ 8 MB; bila besar, kompres dulu. (4) Sebagian HP baru membunyikan musik setelah sentuhan pertama: ketuk tombol musik bulat di pojok kanan bawah |
+| Tema baru/efek tidak muncul | Jalankan `setup` sekali lagi di Apps Script lalu deploy **Versi baru** (lihat bagian pembaruan v2.1.0) |
 | Foto tidak tampil bagi tamu | Domain Google Workspace melarang berbagi publik |
 
 ---

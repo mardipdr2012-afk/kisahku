@@ -1,6 +1,6 @@
-/* KisahKu v2.0.0 — Frontend statis (dibuat dari modules/*.js oleh dev/build.js). Ikon: Lucide (ISC License). */
+/* KisahKu v2.1.0 — Frontend statis (dibuat dari modules/*.js oleh dev/build.js). Ikon: Lucide (ISC License). */
 'use strict';
-const ICONS = {"activity":"<path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"/>","arrow-down":"<path d=\"M12 5v14\"/><path d=\"m19 12-7 7-7-7\"/>","arrow-left":"<path d=\"m12 19-7-7 7-7\"/><path d=\"M19 12H5\"/>","arrow-up":"<path d=\"m5 12 7-7 7 7\"/><path d=\"M12 19V5\"/>","arrow-up-down":"<path d=\"m21 16-4 4-4-4\"/><path d=\"M17 20V4\"/><path d=\"m3 8 4-4 4 4\"/><path d=\"M7 4v16\"/>","bell":"<path d=\"M10.268 21a2 2 0 0 0 3.464 0\"/><path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\"/>","bold":"<path d=\"M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7a4 4 0 0 1 0 8\"/>","building-2":"<path d=\"M10 12h4\"/><path d=\"M10 8h4\"/><path d=\"M14 21v-3a2 2 0 0 0-4 0v3\"/><path d=\"M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2\"/><path d=\"M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16\"/>","calendar":"<path d=\"M8 2v3\"/><path d=\"M16 2v3\"/><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M3 9h18\"/>","calendar-plus":"<path d=\"M16 18h6\"/><path d=\"M16 2v3\"/><path d=\"M19 15v6\"/><path d=\"M21 11.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.3\"/><path d=\"M3 9h18\"/><path d=\"M8 2v3\"/>","camera":"<path d=\"M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z\"/><circle cx=\"12\" cy=\"13\" r=\"3\"/>","chart-column":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M18 17V9\"/><path d=\"M13 17V5\"/><path d=\"M8 17v-3\"/>","check":"<path d=\"M20 6 9 17l-5-5\"/>","check-check":"<path d=\"M18 6 7 17l-5-5\"/><path d=\"m22 10-7.5 7.5L13 16\"/>","chevron-down":"<path d=\"m6 9 6 6 6-6\"/>","chevron-left":"<path d=\"m15 18-6-6 6-6\"/>","chevron-right":"<path d=\"m9 18 6-6-6-6\"/>","circle-check":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m16 9-5.5 5.5L8 12\"/>","circle-help":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5\"/><path d=\"M12 17h.01\"/>","circle-x":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m15 9-6 6\"/><path d=\"m9 9 6 6\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/>","cloud-off":"<path d=\"M10.94 5.274A7 7 0 0 1 15.71 10h1.79a4.5 4.5 0 0 1 4.222 6.057\"/><path d=\"M18.796 18.81A4.5 4.5 0 0 1 17.5 19H9A7 7 0 0 1 5.79 5.78\"/><path d=\"m2 2 20 20\"/>","copy":"<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/>","credit-card":"<rect width=\"20\" height=\"14\" x=\"2\" y=\"5\" rx=\"2\"/><line x1=\"2\" x2=\"22\" y1=\"10\" y2=\"10\"/><path d=\"M6 14h2\"/>","database":"<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5v14a9 3 0 0 0 18 0V5\"/><path d=\"M3 12a9 3 0 0 0 18 0\"/>","download":"<path d=\"M12 15V3\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/>","edit":"<path d=\"M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7\"/><path d=\"M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z\"/>","ellipsis":"<circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"19\" cy=\"12\" r=\"1\"/><circle cx=\"5\" cy=\"12\" r=\"1\"/>","eye":"<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","eye-off":"<path d=\"M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49\"/><path d=\"M14.084 14.158a3 3 0 0 1-4.242-4.242\"/><path d=\"M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143\"/><path d=\"m2 2 20 20\"/>","file":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/>","file-spreadsheet":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/><path d=\"M8 13h2\"/><path d=\"M14 13h2\"/><path d=\"M8 17h2\"/><path d=\"M14 17h2\"/>","file-text":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>","files":"<path d=\"M15 2h-4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8\"/><path d=\"M16.706 2.706A2.4 2.4 0 0 0 15 2v5a1 1 0 0 0 1 1h5a2.4 2.4 0 0 0-.706-1.706z\"/><path d=\"M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1\"/>","form":"<path d=\"M4 14h6\"/><path d=\"M4 2h10\"/><rect x=\"4\" y=\"18\" width=\"16\" height=\"4\" rx=\"1\"/><rect x=\"4\" y=\"6\" width=\"16\" height=\"4\" rx=\"1\"/>","gauge":"<path d=\"m12 14 4-4\"/><path d=\"M3.34 19a10 10 0 1 1 17.32 0\"/>","gift":"<path d=\"M12 7v14\"/><path d=\"M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8\"/><path d=\"M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5\"/><rect x=\"3\" y=\"7\" width=\"18\" height=\"4\" rx=\"1\"/>","globe":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/>","group":"<path d=\"M3 7V5c0-1.1.9-2 2-2h2\"/><path d=\"M17 3h2c1.1 0 2 .9 2 2v2\"/><path d=\"M21 17v2c0 1.1-.9 2-2 2h-2\"/><path d=\"M7 21H5c-1.1 0-2-.9-2-2v-2\"/><rect width=\"7\" height=\"5\" x=\"7\" y=\"7\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"10\" y=\"12\" rx=\"1\"/>","heart":"<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\"/>","heart-handshake":"<path d=\"M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762\"/>","home":"<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/>","house":"<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/>","image-plus":"<path d=\"M16 5h6\"/><path d=\"M19 2v6\"/><path d=\"M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5\"/><path d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/>","images":"<path d=\"m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16\"/><path d=\"M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2\"/><circle cx=\"13\" cy=\"7\" r=\"1\" fill=\"currentColor\"/><rect x=\"8\" y=\"2\" width=\"14\" height=\"14\" rx=\"2\"/>","info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","key-round":"<path d=\"M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z\"/><circle cx=\"16.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/>","layout-dashboard":"<rect width=\"7\" height=\"9\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"9\" x=\"14\" y=\"12\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\"/>","link":"<path d=\"m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13\"/><path d=\"m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11\"/><path d=\"m9 15 6-6\"/>","lock":"<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/>","log-in":"<path d=\"m10 17 5-5-5-5\"/><path d=\"M15 12H3\"/><path d=\"M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4\"/>","log-out":"<path d=\"m16 17 5-5-5-5\"/><path d=\"M21 12H9\"/><path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4\"/>","mail-check":"<path d=\"M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/><path d=\"m16 19 2 2 4-4\"/>","mail-open":"<path d=\"M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0z\"/><path d=\"m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10\"/>","map-pin":"<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/>","menu":"<path d=\"M4 5h16\"/><path d=\"M4 12h16\"/><path d=\"M4 19h16\"/>","message-square-heart":"<path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\"/><path d=\"M7.5 9.5c0 .687.265 1.383.697 1.844l3.009 3.264a1.14 1.14 0 0 0 .407.314 1 1 0 0 0 .783-.004 1.14 1.14 0 0 0 .398-.31l3.008-3.264A2.77 2.77 0 0 0 16.5 9.5 2.5 2.5 0 0 0 12 8a2.5 2.5 0 0 0-4.5 1.5\"/>","moon":"<path d=\"M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401\"/>","music":"<path d=\"M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/><circle cx=\"6\" cy=\"19\" r=\"3\"/>","navigation":"<path d=\"M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z\"/>","package":"<path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z\"/><path d=\"M12 22V12\"/><polyline points=\"3.29 7 12 12 20.71 7\"/><path d=\"m7.5 4.27 9 5.15\"/>","palette":"<path d=\"M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z\"/><circle cx=\"13.5\" cy=\"6.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"17.5\" cy=\"10.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"6.5\" cy=\"12.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"8.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/>","party-popper":"<path d=\"M10 2.015a3 3 0 0 1 .836 3.216\"/><path d=\"M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2\"/><path d=\"M15 2h.01\"/><path d=\"M21 16h.01\"/><path d=\"M22 11.764a3 3 0 0 0-4.246.247\"/><path d=\"M22 7h.01\"/><path d=\"M3.828 15.828 8.13 20.13\"/><path d=\"m5.46 11.462 7.001 7\"/><path d=\"M6 3h.01\"/><path d=\"M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z\"/>","pencil":"<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\"/><path d=\"m15 5 4 4\"/>","phone":"<path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\"/>","pin":"<path d=\"M12 17v5\"/><path d=\"M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z\"/>","plus":"<path d=\"M5 12h14\"/><path d=\"M12 5v14\"/>","qr-code":"<rect width=\"5\" height=\"5\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"5\" height=\"5\" x=\"16\" y=\"3\" rx=\"1\"/><rect width=\"5\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\"/><path d=\"M21 16h-3a2 2 0 0 0-2 2v3\"/><path d=\"M21 21v.01\"/><path d=\"M12 7v3a2 2 0 0 1-2 2H7\"/><path d=\"M3 12h.01\"/><path d=\"M12 3h.01\"/><path d=\"M12 16v.01\"/><path d=\"M16 12h1\"/><path d=\"M21 12v.01\"/><path d=\"M12 21v-1\"/>","refresh-cw":"<path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\"/><path d=\"M8 16H3v5\"/>","save":"<path d=\"M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\"/><path d=\"M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7\"/><path d=\"M7 3v4a1 1 0 0 0 1 1h7\"/>","scan":"<path d=\"M3 7V5a2 2 0 0 1 2-2h2\"/><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"/><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"/><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"/>","scan-line":"<path d=\"M3 7V5a2 2 0 0 1 2-2h2\"/><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"/><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"/><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"/><path d=\"M7 12h10\"/>","scroll":"<path d=\"M19 17V5a2 2 0 0 0-2-2H4\"/><path d=\"M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3\"/>","search":"<path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/>","send":"<path d=\"M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z\"/><path d=\"M20.7 3.3 9.34 14.66\"/>","settings":"<path d=\"M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","shield-check":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12 2 2 4-4\"/>","sparkles":"<path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\"/><path d=\"M20 2v4\"/><path d=\"M22 4h-4\"/><circle cx=\"4\" cy=\"20\" r=\"2\"/>","sun":"<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2\"/><path d=\"M12 20v2\"/><path d=\"m4.93 4.93 1.41 1.41\"/><path d=\"m17.66 17.66 1.41 1.41\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"m6.34 17.66-1.41 1.41\"/><path d=\"m19.07 4.93-1.41 1.41\"/>","table":"<path d=\"M12 3v18\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M3 9h18\"/><path d=\"M3 15h18\"/>","text":"<path d=\"M21 5H3\"/><path d=\"M15 12H3\"/><path d=\"M17 19H3\"/>","ticket":"<path d=\"M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z\"/><path d=\"M13 5v2\"/><path d=\"M13 17v2\"/><path d=\"M13 11v2\"/>","trash-2":"<path d=\"M10 11v6\"/><path d=\"M14 11v6\"/><path d=\"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\"/><path d=\"M3 6h18\"/><path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\"/>","triangle-alert":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","undo-2":"<path d=\"M9 14 4 9l5-5\"/><path d=\"M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5H11\"/>","upload":"<path d=\"M12 3v12\"/><path d=\"m17 8-5-5-5 5\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/>","user":"<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\"/><circle cx=\"12\" cy=\"7\" r=\"4\"/>","user-check":"<path d=\"m16 11 2 2 4-4\"/><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/>","user-plus":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><line x1=\"19\" x2=\"19\" y1=\"8\" y2=\"14\"/><line x1=\"22\" x2=\"16\" y1=\"11\" y2=\"11\"/>","users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><path d=\"M16 3.128a4 4 0 0 1 0 7.744\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/>","wallet":"<path d=\"M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1\"/><path d=\"M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4\"/>","wifi":"<path d=\"M12 20h.01\"/><path d=\"M2 8.82a15 15 0 0 1 20 0\"/><path d=\"M5 12.859a10 10 0 0 1 14 0\"/><path d=\"M8.5 16.429a5 5 0 0 1 7 0\"/>","wifi-off":"<path d=\"M12 20h.01\"/><path d=\"M8.5 16.429a5 5 0 0 1 7 0\"/><path d=\"M5 12.859a10 10 0 0 1 5.17-2.69\"/><path d=\"M19 12.859a10 10 0 0 0-2.007-1.523\"/><path d=\"M2 8.82a15 15 0 0 1 4.177-2.643\"/><path d=\"M22 8.82a15 15 0 0 0-11.288-3.764\"/><path d=\"m2 2 20 20\"/>","x":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>"};
+const ICONS = {"activity":"<path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"/>","arrow-down":"<path d=\"M12 5v14\"/><path d=\"m19 12-7 7-7-7\"/>","arrow-left":"<path d=\"m12 19-7-7 7-7\"/><path d=\"M19 12H5\"/>","arrow-up":"<path d=\"m5 12 7-7 7 7\"/><path d=\"M12 19V5\"/>","arrow-up-down":"<path d=\"m21 16-4 4-4-4\"/><path d=\"M17 20V4\"/><path d=\"m3 8 4-4 4 4\"/><path d=\"M7 4v16\"/>","bell":"<path d=\"M10.268 21a2 2 0 0 0 3.464 0\"/><path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\"/>","bold":"<path d=\"M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7a4 4 0 0 1 0 8\"/>","building-2":"<path d=\"M10 12h4\"/><path d=\"M10 8h4\"/><path d=\"M14 21v-3a2 2 0 0 0-4 0v3\"/><path d=\"M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2\"/><path d=\"M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16\"/>","calendar":"<path d=\"M8 2v3\"/><path d=\"M16 2v3\"/><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M3 9h18\"/>","calendar-plus":"<path d=\"M16 18h6\"/><path d=\"M16 2v3\"/><path d=\"M19 15v6\"/><path d=\"M21 11.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.3\"/><path d=\"M3 9h18\"/><path d=\"M8 2v3\"/>","camera":"<path d=\"M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z\"/><circle cx=\"12\" cy=\"13\" r=\"3\"/>","chart-column":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M18 17V9\"/><path d=\"M13 17V5\"/><path d=\"M8 17v-3\"/>","check":"<path d=\"M20 6 9 17l-5-5\"/>","check-check":"<path d=\"M18 6 7 17l-5-5\"/><path d=\"m22 10-7.5 7.5L13 16\"/>","chevron-down":"<path d=\"m6 9 6 6 6-6\"/>","chevron-left":"<path d=\"m15 18-6-6 6-6\"/>","chevron-right":"<path d=\"m9 18 6-6-6-6\"/>","circle-check":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m16 9-5.5 5.5L8 12\"/>","circle-help":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5\"/><path d=\"M12 17h.01\"/>","circle-x":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m15 9-6 6\"/><path d=\"m9 9 6 6\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6l4 2\"/>","cloud-off":"<path d=\"M10.94 5.274A7 7 0 0 1 15.71 10h1.79a4.5 4.5 0 0 1 4.222 6.057\"/><path d=\"M18.796 18.81A4.5 4.5 0 0 1 17.5 19H9A7 7 0 0 1 5.79 5.78\"/><path d=\"m2 2 20 20\"/>","copy":"<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/>","credit-card":"<rect width=\"20\" height=\"14\" x=\"2\" y=\"5\" rx=\"2\"/><line x1=\"2\" x2=\"22\" y1=\"10\" y2=\"10\"/><path d=\"M6 14h2\"/>","database":"<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5v14a9 3 0 0 0 18 0V5\"/><path d=\"M3 12a9 3 0 0 0 18 0\"/>","download":"<path d=\"M12 15V3\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/>","edit":"<path d=\"M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7\"/><path d=\"M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z\"/>","ellipsis":"<circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"19\" cy=\"12\" r=\"1\"/><circle cx=\"5\" cy=\"12\" r=\"1\"/>","eye":"<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","eye-off":"<path d=\"M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49\"/><path d=\"M14.084 14.158a3 3 0 0 1-4.242-4.242\"/><path d=\"M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143\"/><path d=\"m2 2 20 20\"/>","file":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/>","file-spreadsheet":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/><path d=\"M8 13h2\"/><path d=\"M14 13h2\"/><path d=\"M8 17h2\"/><path d=\"M14 17h2\"/>","file-text":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>","files":"<path d=\"M15 2h-4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8\"/><path d=\"M16.706 2.706A2.4 2.4 0 0 0 15 2v5a1 1 0 0 0 1 1h5a2.4 2.4 0 0 0-.706-1.706z\"/><path d=\"M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1\"/>","form":"<path d=\"M4 14h6\"/><path d=\"M4 2h10\"/><rect x=\"4\" y=\"18\" width=\"16\" height=\"4\" rx=\"1\"/><rect x=\"4\" y=\"6\" width=\"16\" height=\"4\" rx=\"1\"/>","gauge":"<path d=\"m12 14 4-4\"/><path d=\"M3.34 19a10 10 0 1 1 17.32 0\"/>","gift":"<path d=\"M12 7v14\"/><path d=\"M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8\"/><path d=\"M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5\"/><rect x=\"3\" y=\"7\" width=\"18\" height=\"4\" rx=\"1\"/>","globe":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/>","group":"<path d=\"M3 7V5c0-1.1.9-2 2-2h2\"/><path d=\"M17 3h2c1.1 0 2 .9 2 2v2\"/><path d=\"M21 17v2c0 1.1-.9 2-2 2h-2\"/><path d=\"M7 21H5c-1.1 0-2-.9-2-2v-2\"/><rect width=\"7\" height=\"5\" x=\"7\" y=\"7\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"10\" y=\"12\" rx=\"1\"/>","heart":"<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\"/>","heart-handshake":"<path d=\"M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762\"/>","home":"<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/>","house":"<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/>","image-plus":"<path d=\"M16 5h6\"/><path d=\"M19 2v6\"/><path d=\"M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5\"/><path d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/>","images":"<path d=\"m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16\"/><path d=\"M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2\"/><circle cx=\"13\" cy=\"7\" r=\"1\" fill=\"currentColor\"/><rect x=\"8\" y=\"2\" width=\"14\" height=\"14\" rx=\"2\"/>","info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","key-round":"<path d=\"M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z\"/><circle cx=\"16.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/>","layout-dashboard":"<rect width=\"7\" height=\"9\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"9\" x=\"14\" y=\"12\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\"/>","link":"<path d=\"m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13\"/><path d=\"m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11\"/><path d=\"m9 15 6-6\"/>","lock":"<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/>","log-in":"<path d=\"m10 17 5-5-5-5\"/><path d=\"M15 12H3\"/><path d=\"M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4\"/>","log-out":"<path d=\"m16 17 5-5-5-5\"/><path d=\"M21 12H9\"/><path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4\"/>","mail-check":"<path d=\"M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/><path d=\"m16 19 2 2 4-4\"/>","mail-open":"<path d=\"M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0z\"/><path d=\"m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10\"/>","map-pin":"<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/>","menu":"<path d=\"M4 5h16\"/><path d=\"M4 12h16\"/><path d=\"M4 19h16\"/>","message-square-heart":"<path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\"/><path d=\"M7.5 9.5c0 .687.265 1.383.697 1.844l3.009 3.264a1.14 1.14 0 0 0 .407.314 1 1 0 0 0 .783-.004 1.14 1.14 0 0 0 .398-.31l3.008-3.264A2.77 2.77 0 0 0 16.5 9.5 2.5 2.5 0 0 0 12 8a2.5 2.5 0 0 0-4.5 1.5\"/>","moon":"<path d=\"M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401\"/>","music":"<path d=\"M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/><circle cx=\"6\" cy=\"19\" r=\"3\"/>","navigation":"<path d=\"M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z\"/>","package":"<path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z\"/><path d=\"M12 22V12\"/><polyline points=\"3.29 7 12 12 20.71 7\"/><path d=\"m7.5 4.27 9 5.15\"/>","palette":"<path d=\"M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z\"/><circle cx=\"13.5\" cy=\"6.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"17.5\" cy=\"10.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"6.5\" cy=\"12.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"8.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/>","party-popper":"<path d=\"M10 2.015a3 3 0 0 1 .836 3.216\"/><path d=\"M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2\"/><path d=\"M15 2h.01\"/><path d=\"M21 16h.01\"/><path d=\"M22 11.764a3 3 0 0 0-4.246.247\"/><path d=\"M22 7h.01\"/><path d=\"M3.828 15.828 8.13 20.13\"/><path d=\"m5.46 11.462 7.001 7\"/><path d=\"M6 3h.01\"/><path d=\"M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z\"/>","pause":"<rect x=\"14\" y=\"3\" width=\"5\" height=\"18\" rx=\"1\"/><rect x=\"5\" y=\"3\" width=\"5\" height=\"18\" rx=\"1\"/>","pencil":"<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\"/><path d=\"m15 5 4 4\"/>","phone":"<path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\"/>","pin":"<path d=\"M12 17v5\"/><path d=\"M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z\"/>","play":"<path d=\"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z\"/>","plus":"<path d=\"M5 12h14\"/><path d=\"M12 5v14\"/>","qr-code":"<rect width=\"5\" height=\"5\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"5\" height=\"5\" x=\"16\" y=\"3\" rx=\"1\"/><rect width=\"5\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\"/><path d=\"M21 16h-3a2 2 0 0 0-2 2v3\"/><path d=\"M21 21v.01\"/><path d=\"M12 7v3a2 2 0 0 1-2 2H7\"/><path d=\"M3 12h.01\"/><path d=\"M12 3h.01\"/><path d=\"M12 16v.01\"/><path d=\"M16 12h1\"/><path d=\"M21 12v.01\"/><path d=\"M12 21v-1\"/>","refresh-cw":"<path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\"/><path d=\"M8 16H3v5\"/>","save":"<path d=\"M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\"/><path d=\"M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7\"/><path d=\"M7 3v4a1 1 0 0 0 1 1h7\"/>","scan":"<path d=\"M3 7V5a2 2 0 0 1 2-2h2\"/><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"/><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"/><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"/>","scan-line":"<path d=\"M3 7V5a2 2 0 0 1 2-2h2\"/><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"/><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"/><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"/><path d=\"M7 12h10\"/>","scroll":"<path d=\"M19 17V5a2 2 0 0 0-2-2H4\"/><path d=\"M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3\"/>","search":"<path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/>","send":"<path d=\"M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z\"/><path d=\"M20.7 3.3 9.34 14.66\"/>","settings":"<path d=\"M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","shield-check":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12 2 2 4-4\"/>","sparkles":"<path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\"/><path d=\"M20 2v4\"/><path d=\"M22 4h-4\"/><circle cx=\"4\" cy=\"20\" r=\"2\"/>","sun":"<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2\"/><path d=\"M12 20v2\"/><path d=\"m4.93 4.93 1.41 1.41\"/><path d=\"m17.66 17.66 1.41 1.41\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"m6.34 17.66-1.41 1.41\"/><path d=\"m19.07 4.93-1.41 1.41\"/>","table":"<path d=\"M12 3v18\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M3 9h18\"/><path d=\"M3 15h18\"/>","text":"<path d=\"M21 5H3\"/><path d=\"M15 12H3\"/><path d=\"M17 19H3\"/>","ticket":"<path d=\"M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z\"/><path d=\"M13 5v2\"/><path d=\"M13 17v2\"/><path d=\"M13 11v2\"/>","trash-2":"<path d=\"M10 11v6\"/><path d=\"M14 11v6\"/><path d=\"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\"/><path d=\"M3 6h18\"/><path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\"/>","triangle-alert":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","undo-2":"<path d=\"M9 14 4 9l5-5\"/><path d=\"M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5H11\"/>","upload":"<path d=\"M12 3v12\"/><path d=\"m17 8-5-5-5 5\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/>","user":"<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\"/><circle cx=\"12\" cy=\"7\" r=\"4\"/>","user-check":"<path d=\"m16 11 2 2 4-4\"/><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/>","user-plus":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><line x1=\"19\" x2=\"19\" y1=\"8\" y2=\"14\"/><line x1=\"22\" x2=\"16\" y1=\"11\" y2=\"11\"/>","users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><path d=\"M16 3.128a4 4 0 0 1 0 7.744\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/>","wallet":"<path d=\"M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1\"/><path d=\"M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4\"/>","wifi":"<path d=\"M12 20h.01\"/><path d=\"M2 8.82a15 15 0 0 1 20 0\"/><path d=\"M5 12.859a10 10 0 0 1 14 0\"/><path d=\"M8.5 16.429a5 5 0 0 1 7 0\"/>","wifi-off":"<path d=\"M12 20h.01\"/><path d=\"M8.5 16.429a5 5 0 0 1 7 0\"/><path d=\"M5 12.859a10 10 0 0 1 5.17-2.69\"/><path d=\"M19 12.859a10 10 0 0 0-2.007-1.523\"/><path d=\"M2 8.82a15 15 0 0 1 4.177-2.643\"/><path d=\"M22 8.82a15 15 0 0 0-11.288-3.764\"/><path d=\"m2 2 20 20\"/>","x":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>"};
 // ════════════════════════════════════════════════════════════
 // BAGIAN 1: UTILITAS DASAR
 // ════════════════════════════════════════════════════════════
@@ -26,6 +26,9 @@ const LS = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* penuh / diblokir */ } },
   del(k) { try { localStorage.removeItem(k); } catch (e) { /* abaikan */ } }
 };
+/** Efek animasi undangan per tema (kunci cocok dengan EFEK_TEMA di backend). */
+const EFEK_LIST = [['daun', 'Daun melayang'], ['kelopak', 'Kelopak berjatuhan'], ['hati', 'Hati melayang naik'], ['bintang', 'Bintang berkelip'], ['debu', 'Debu emas'], ['kupu', 'Kupu-kupu'], ['bokeh', 'Cahaya bokeh'], ['kunang', 'Kunang-kunang'], ['sakura', 'Bunga sakura'], ['gelembung', 'Gelembung'], ['konfeti', 'Konfeti'], ['tanpa', 'Tanpa efek']];
+const EFEK_ID = { 'tema-sage': 'daun', 'tema-rose': 'hati', 'tema-navy': 'bintang', 'tema-jawa': 'debu', 'tema-lavender': 'kupu', 'tema-sunset': 'bokeh', 'tema-emerald': 'kunang', 'tema-sakura': 'sakura', 'tema-ocean': 'gelembung', 'tema-champagne': 'konfeti' };
 const KELOMPOK = ['Keluarga', 'Teman', 'Kantor', 'Tetangga', 'Lainnya'];
 const ST_LABEL = { hadir: 'Hadir', tidak: 'Tidak Hadir', ragu: 'Ragu', belum: 'Belum Jawab' };
 const ST_BADGE = { hadir: 'b-hadir', tidak: 'b-tidak', ragu: 'b-ragu', belum: 'b-netral' };
@@ -73,6 +76,7 @@ const CFG_OK = (/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(
 const RPCMAP = {
   api_public: ['public', false, (slug, kode) => ({ slug, kode })],
   api_ucapan: ['ucapan', false, (slug, page) => ({ slug, page })],
+  api_musik: ['musik', false, slug => ({ slug })],
   api_rsvp: ['rsvp', false, (slug, kode, d, deviceId) => ({ slug, kode, d, deviceId })],
   api_login: ['login', false, (u, p) => ({ u, p })],
   api_loginPin: ['loginPin', false, (slug, pin, nama) => ({ slug, pin, nama })],
@@ -88,7 +92,7 @@ const RPCMAP = {
   api_arsip: ['arsip', true, o => o]
 };
 /** Aksi BACA: aman diulang otomatis & digabung. Aksi tulis TIDAK PERNAH diulang otomatis saat jaringan putus. */
-const READS = new Set(['public', 'ucapan', 'boot', 'bundle', 'hadirSync', 'admin']);
+const READS = new Set(['public', 'ucapan', 'musik', 'boot', 'bundle', 'hadirSync', 'admin']);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const _inflight = {};
 function netErr(msg) { const e = new Error(msg); e.network = true; return e; }
@@ -129,7 +133,7 @@ function rpc(fn, ...args) {
   const [action, withToken, map] = m;
   const token = withToken ? args.shift() : '';
   const payload = map(...args);
-  const run = () => post(action, payload, token).then(unwrap);
+  const run = () => post(action, payload, token, action === 'musik' ? 120000 : 45000).then(unwrap);
   if (!READS.has(action)) return run();
   const key = action + '|' + token + '|' + JSON.stringify(payload);   // permintaan baca identik menumpang satu perjalanan
   return _inflight[key] || (_inflight[key] = run().finally(() => { delete _inflight[key]; }));
@@ -1248,7 +1252,7 @@ PAGES.acara = () => {
         <div class="strong small">${esc(t.nama)}</div><div class="small muted">${esc(t.font_judul)}</div></button>`).join('') || '<div class="muted small">Belum ada tema aktif.</div>'}</div>
       <div class="mb-16">${photoPick('sampul', 'foto_sampul', 'Foto sampul (tampil di halaman depan)', true)}</div>
       <div class="form-grid two">${F_ACARA.kutipan.map(f => fieldHTML(f, a[f.k])).join('')}
-        <div class="field"><span>Unggah musik</span><div class="row-sm wrap"><button type="button" class="btn btn-outline btn-sm" data-act="acMusik">${ic('music', 'ic-sm')}Pilih MP3</button>${a.url_musik ? `<audio controls preload="none" src="${esc(a.url_musik)}" style="height:36px;max-width:100%"></audio>` : '<span class="small muted">Belum ada musik</span>'}</div><small class="help">Maks 8 MB. Musik diputar saat tamu membuka undangan.</small></div></div>
+        <div class="field"><span>Unggah musik</span><div class="row-sm wrap"><button type="button" class="btn btn-outline btn-sm" data-act="acMusik">${ic('music', 'ic-sm')}Pilih MP3</button>${a.url_musik ? `<button type="button" class="btn btn-ghost btn-sm" data-act="acMusikUji">${ic('play', 'ic-sm')}Uji putar</button>` : '<span class="small muted">Belum ada musik</span>'}</div><small class="help">Maks 8 MB (disarankan ≤ 3 MB agar cepat dimuat). Musik diputar saat tamu menekan Buka Undangan.</small></div></div>
     </div>
     <div class="card"><div class="row-sm mb-16"><span class="icon-box">${ic('globe', 'ic-sm')}</span><h2>Alamat undangan</h2></div><div class="form-grid two">${F_ACARA.publik.map(f => fieldHTML(f, a[f.k])).join('')}</div></div>
     <div class="savebar" hidden><span class="grow small strong">Ada perubahan yang belum disimpan</span><button type="button" class="btn btn-ghost btn-sm" data-act="acBatal">Batalkan</button><button type="submit" class="btn btn-primary btn-sm">${ic('save', 'ic-sm')}Simpan</button></div>
@@ -1299,6 +1303,14 @@ Object.assign(ACT, {
     } catch (e) { if (ph) ph.innerHTML = before; toast(e.message, 'err'); }
   },
   acFotoDel: el => { delete PREV[el.dataset.kind]; enqueue('acara.update', { id_acara: IDA(), [el.dataset.field]: '' }); },
+  acMusikUji: async el => {
+    const au = el._au || (el._au = new Audio()); au.loop = true;
+    if (!au.paused) { au.pause(); el.innerHTML = `${ic('play', 'ic-sm')}Uji putar`; return; }
+    el.disabled = true; el.innerHTML = '<span class="spinner sm"></span>Memuat…';
+    try { au.src = await musikLoad(AC().slug, AC().url_musik); await au.play(); el.innerHTML = `${ic('pause', 'ic-sm')}Hentikan`; }
+    catch (e) { el.innerHTML = `${ic('play', 'ic-sm')}Uji putar`; toast('Musik tidak bisa diputar: ' + (e.message || 'periksa berkas MP3'), 'err'); }
+    el.disabled = false;
+  },
   acMusik: async () => {
     const [file] = await pickFile('audio/*,.mp3'); if (!file) return;
     try {
@@ -2066,17 +2078,18 @@ const F_TEMA = [
   { k: 'warna_latar', label: 'Warna latar', type: 'color', def: '#FBF8F3' }, { k: 'warna_teks', label: 'Warna teks', type: 'color', def: '#0F2A2E' },
   { k: 'font_judul', label: 'Font judul', type: 'select', options: FONT_J }, { k: 'font_isi', label: 'Font isi', type: 'select', options: FONT_B },
   { k: 'url_latar', label: 'Gambar latar (opsional)', max: 300, ph: 'https://…', span: true }, { k: 'url_ornamen', label: 'Ornamen (opsional, PNG transparan)', max: 300, ph: 'https://…', span: true },
+  { k: 'efek', label: 'Efek animasi', type: 'select', options: EFEK_LIST },
   { k: 'status_aktif', label: 'Status', type: 'select', options: [['ya', 'Aktif (bisa dipilih klien)'], ['tidak', 'Nonaktif']] }
 ];
 PAGES['adm-tema'] = () => {
   const list = S.admin ? S.admin.tema : [];
   const used = id => S.admin.acara.filter(a => a.id_tema === id).length;
   return pageHead('Tema Undangan', 'Tema aktif dapat dipilih klien di menu Data Acara.', `<button type="button" class="btn btn-primary" data-act="temaAdd">${ic('plus', 'ic-sm')}Tema Baru</button>`) +
-    `<div class="grid g3">${list.map(t => `<div class="card card-lift stack-sm" style="gap:12px">${temaPrev(t, 120)}<div class="row-sm"><div class="grow" style="min-width:0"><div class="strong truncate">${esc(t.nama)}</div><div class="small muted">${esc(t.font_judul)} · ${esc(t.font_isi)} · dipakai ${used(t.id_tema)} acara</div></div>${t.status_aktif === 'ya' ? '<span class="badge b-hadir">Aktif</span>' : '<span class="badge b-netral">Nonaktif</span>'}</div>
+    `<div class="grid g3">${list.map(t => `<div class="card card-lift stack-sm" style="gap:12px">${temaPrev(t, 120)}<div class="row-sm"><div class="grow" style="min-width:0"><div class="strong truncate">${esc(t.nama)}</div><div class="small muted">${esc(t.font_judul)} · ${esc(t.font_isi)} · efek ${esc((EFEK_LIST.find(x => x[0] === (t.efek || EFEK_ID[t.id_tema] || 'bokeh')) || ['', 'Bokeh'])[1])} · dipakai ${used(t.id_tema)} acara</div></div>${t.status_aktif === 'ya' ? '<span class="badge b-hadir">Aktif</span>' : '<span class="badge b-netral">Nonaktif</span>'}</div>
       <div class="row-sm"><button type="button" class="btn btn-outline btn-sm grow" data-act="temaEdit" data-id="${esc(t.id_tema)}">${ic('pencil', 'ic-sm')}Ubah</button><button type="button" class="btn btn-icon btn-sm btn-ghost" data-act="temaDel" data-id="${esc(t.id_tema)}" aria-label="Hapus tema ${esc(t.nama)}">${ic('trash-2', 'ic-sm')}</button></div></div>`).join('')}</div>`;
 };
 function temaForm(t) {
-  const vals = Object.assign({ warna_utama: '#0F766E', warna_aksen: '#14B8A6', warna_latar: '#FBF8F3', warna_teks: '#0F2A2E', font_judul: FONT_J[0], font_isi: FONT_B[0], status_aktif: 'ya' }, t || {});
+  const vals = Object.assign({ warna_utama: '#0F766E', warna_aksen: '#14B8A6', warna_latar: '#FBF8F3', warna_teks: '#0F2A2E', font_judul: FONT_J[0], font_isi: FONT_B[0], status_aktif: 'ya', efek: 'bokeh' }, t || {}, t && !t.efek ? { efek: EFEK_ID[t.id_tema] || 'bokeh' } : {});
   const fields = [{ k: 'prev', type: 'html', span: true, html: `<div data-tprev>${temaPrev(vals, 130)}</div><div class="small mt-8" data-kontras></div>` }, ...F_TEMA,
     { k: 'upl', type: 'html', span: true, html: `<button type="button" class="btn btn-ghost btn-sm" data-upl-latar>${ic('upload', 'ic-sm')}Unggah gambar latar</button>` }];
   const m = formModal({ title: t ? 'Ubah tema' : 'Tema baru', size: 'wide', fields, values: vals,
@@ -2443,7 +2456,7 @@ async function bootInvite() {
   catch (e) { initInvite(null, e.message); }
   hideSplash();
 }
-function invStop() { clearInterval(IV.timer); IV.obs.forEach(o => o.disconnect()); IV.obs = []; const m = $('#bgm'); if (m) { m.pause(); } document.body.style.overflow = ''; }
+function invStop() { clearInterval(IV.timer); IV.obs.forEach(o => o.disconnect()); IV.obs = []; IV.want = false; fxStop(); autoScrollStop(); const m = $('#bgm'); if (m) { m.pause(); delete m.dataset.ready; } document.body.style.overflow = ''; }
 
 function initInvite(data, err, opts = {}) {
   invStop();
@@ -2470,7 +2483,9 @@ function initInvite(data, err, opts = {}) {
   if (IV.rsvp) { IV.st = IV.rsvp.status_hadir; IV.n = Number(IV.rsvp.jumlah_orang) || 1; } else { IV.st = 'hadir'; IV.n = Math.min(2, (g && Number(g.kuota_orang)) || 2); }
   const ucap = data.ucapan.slice();
   if (IV.rsvp && IV.rsvp.pending && String(IV.rsvp.ucapan || '').trim()) ucap.unshift({ nama: IV.rsvp.nama || (g && g.nama) || 'Anda', status_hadir: IV.rsvp.status_hadir, ucapan: IV.rsvp.ucapan, waktu: IV.rsvp.waktu });
+  const efek = t.efek || EFEK_ID[t.id_tema] || 'bokeh';
   root.innerHTML = `${opts.preview ? `<div class="inv-preview-bar">${ic('eye', 'ic-sm')}<span class="grow">Mode pratinjau${a.status !== 'terbit' ? ' · undangan masih draf' : ''}. RSVP tidak dikirim.</span><button type="button" class="btn btn-sm" data-iv="exit">${ic('x', 'ic-sm')}Tutup</button></div>` : ''}
+  <canvas class="inv-fx" id="inv-fx" aria-hidden="true"></canvas>
   <div class="inv-cover" id="inv-cover"><div class="inv-cover-in">${cover}<div class="inv-shade"></div><div class="inv-cover-c">
     <span class="inv-eyebrow">The Wedding of</span><h1 class="inv-names">${names}</h1><span style="color:#CCFBF1">${esc(fmtTgl(a.tgl_resepsi))}</span>
     <div class="inv-guest"><div class="small" style="color:#5B6F72">Kepada Yth. Bapak/Ibu/Saudara/i</div><div style="font:600 20px/28px var(--f-h);margin-top:4px">${esc(g ? g.nama : 'Tamu Undangan')}</div>${g && Number(g.kuota_orang) > 1 ? `<div class="small" style="color:#5B6F72;margin-top:2px">Undangan berlaku untuk ${num(g.kuota_orang)} orang</div>` : ''}</div>
@@ -2501,7 +2516,9 @@ function initInvite(data, err, opts = {}) {
   </div>
   <div class="inv-dock" id="iv-dock" hidden><nav aria-label="Navigasi undangan">${[['home', 'house', 'Beranda'], ['mempelai', 'heart', 'Mempelai'], ['acara', 'calendar', 'Acara'], [data.galeri.length ? 'galeri' : 'ucapan', data.galeri.length ? 'images' : 'message-square-heart', data.galeri.length ? 'Galeri' : 'Ucapan'], ['rsvp', 'mail-check', 'RSVP']].map(([id, i, l]) => `<button type="button" data-iv="nav" data-to="${id}" aria-label="${l}">${ic(i, 'ic-sm')}<span>${l}</span></button>`).join('')}</nav>
     ${a.url_musik ? `<button type="button" class="inv-music" data-iv="music" aria-label="Putar/hentikan musik">${ic('music', 'ic-sm')}</button>` : ''}</div>`;
-  const bgm = $('#bgm'); if (a.url_musik) { bgm.src = a.url_musik; } else bgm.removeAttribute('src');
+  const bgm = $('#bgm'); bgm.removeAttribute('src'); delete bgm.dataset.ready; IV.want = false;
+  if (a.url_musik) setTimeout(() => { if (IV.d === data) ivMusikSiap(); }, opts.preview ? 300 : 1200);   // unduh di latar agar langsung bunyi saat dibuka
+  if (efek !== 'tanpa') fxStart($('#inv-fx'), efek, t.warna_utama || '#0F766E', t.warna_aksen || '#14B8A6');
   document.body.style.overflow = 'hidden';
   ivRsvpRender();
   ivCountdown(); IV.timer = setInterval(ivCountdown, 1000);
@@ -2618,9 +2635,10 @@ document.addEventListener('click', e => {
   const k = el.dataset.iv, kuota = Math.max(1, Number(IV.d.tamu ? IV.d.tamu.kuota_orang : 2) || 2);
   if (k === 'open') {
     $('#inv-cover').classList.add('open'); document.body.style.overflow = ''; $('#iv-dock').hidden = false;
-    const m = $('#bgm'); if (m.getAttribute('src')) m.play().then(() => { const b = $('[data-iv="music"]'); if (b) b.classList.add('on'); }).catch(() => {});
-    setTimeout(() => { const c = $('#inv-cover'); if (c) c.style.display = 'none'; }, 750);
-  } else if (k === 'music') { const m = $('#bgm'); if (m.paused) m.play().then(() => el.classList.add('on')).catch(() => toast('Musik belum bisa diputar.', 'warn')); else { m.pause(); el.classList.remove('on'); } }
+    const fx = $('#inv-fx'); if (fx) fx.classList.add('pg');
+    if (IV.d.acara.url_musik) ivMusikPlay(true);
+    setTimeout(() => { const c = $('#inv-cover'); if (c) c.style.display = 'none'; if (IV.d) { window.scrollTo(0, 0); autoScrollStart(); if (AS.on) toast('Gulir otomatis aktif. Sentuh layar untuk berhenti.', 'ok', { ms: 3500 }); } }, 900);
+  } else if (k === 'music') { ivMusikToggle(el); }
   else if (k === 'nav') { const s = $('#iv-' + el.dataset.to); if (s) s.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }
   else if (k === 'gal') lightbox(IV.d.galeri.map(g => ({ src: g.url, cap: g.keterangan })), Number(el.dataset.i));
   else if (k === 'copy') copyText(el.dataset.text, 'Disalin');
@@ -2635,6 +2653,171 @@ document.addEventListener('click', e => {
       .catch(() => { IV.page--; el.disabled = false; toast('Gagal memuat ucapan. Coba lagi.', 'err'); });
   } else if (k === 'exit' && IV.opts.onExit) IV.opts.onExit();
 });
+
+// ════════════════════════════════════════════════════════════
+// BAGIAN 35: EFEK ANIMASI UNDANGAN, GULIR OTOMATIS, MUSIK LATAR
+// ════════════════════════════════════════════════════════════
+const REDUCED = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// ── Efek partikel di <canvas> (ringan: ±16 partikel, berhenti saat tab tersembunyi) ──
+const FXC = {
+  daun:      { n: 14, shape: 'daun',    mode: 'fall',   r: [9, 15],  v: [24, 44], a: [.55, .85], sway: 26 },
+  kelopak:   { n: 16, shape: 'kelopak', mode: 'fall',   r: [7, 12],  v: [26, 48], a: [.55, .85], sway: 30 },
+  sakura:    { n: 15, shape: 'sakura',  mode: 'fall',   r: [8, 13],  v: [22, 40], a: [.7, .95],  sway: 34 },
+  hati:      { n: 12, shape: 'hati',    mode: 'rise',   r: [7, 13],  v: [26, 46], a: [.4, .75],  sway: 22 },
+  bintang:   { n: 22, shape: 'bintang', mode: 'twinkle', r: [4, 9],  v: [0, 0],   a: [.5, 1],    sway: 0 },
+  debu:      { n: 26, shape: 'debu',    mode: 'rise',   r: [1.6, 3.4], v: [10, 26], a: [.5, .95], sway: 14 },
+  kupu:      { n: 6,  shape: 'kupu',    mode: 'wander', r: [9, 14],  v: [34, 60], a: [.75, .95], sway: 0 },
+  bokeh:     { n: 11, shape: 'bokeh',   mode: 'rise',   r: [18, 46], v: [8, 18],  a: [.12, .26], sway: 16 },
+  kunang:    { n: 16, shape: 'kunang',  mode: 'wander', r: [5, 10],  v: [12, 26], a: [.5, 1],    sway: 0 },
+  gelembung: { n: 14, shape: 'gelembung', mode: 'rise', r: [5, 16],  v: [18, 40], a: [.5, .85],  sway: 18 },
+  konfeti:   { n: 22, shape: 'konfeti', mode: 'fall',   r: [4, 7],   v: [40, 76], a: [.8, 1],    sway: 20 }
+};
+const FX = { raf: 0, cv: null, ctx: null, ps: [], t0: 0, last: 0, kind: '', cols: [], W: 0, H: 0, on: false };
+const rnd = (a, b) => a + Math.random() * (b - a);
+
+function fxSize() {
+  const cv = FX.cv; if (!cv) return;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  FX.W = cv.clientWidth; FX.H = cv.clientHeight;
+  cv.width = Math.round(FX.W * dpr); cv.height = Math.round(FX.H * dpr);
+  FX.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+function fxSpawn(i, first) {
+  const c = FXC[FX.kind], m = c.mode, W = FX.W, H = FX.H;
+  const p = { x: rnd(0, W), y: rnd(0, H), r: rnd(c.r[0], c.r[1]), vy: rnd(c.v[0], c.v[1]), vx: rnd(-8, 8), a: rnd(c.a[0], c.a[1]),
+    rot: rnd(0, 6.28), vr: rnd(-1.2, 1.2), ph: rnd(0, 6.28), sp: rnd(.6, 1.6), col: FX.cols[i % FX.cols.length] };
+  if (!first) { if (m === 'fall') { p.y = -p.r * 2; } else if (m === 'rise') { p.y = H + p.r * 2; } }
+  if (m === 'wander') { p.ang = rnd(0, 6.28); p.turn = rnd(-1.4, 1.4); }
+  return p;
+}
+function fxDraw(x, p, t) {
+  const c = FXC[FX.kind], r = p.r; x.save(); x.translate(p.x, p.y); x.globalAlpha = p.a; x.fillStyle = p.col; x.strokeStyle = p.col;
+  switch (c.shape) {
+    case 'daun': x.rotate(p.rot); x.beginPath(); x.moveTo(0, -r); x.quadraticCurveTo(r * .9, -r * .2, 0, r); x.quadraticCurveTo(-r * .9, -r * .2, 0, -r); x.fill();
+      x.globalAlpha = p.a * .6; x.strokeStyle = '#fff'; x.lineWidth = 1; x.beginPath(); x.moveTo(0, -r * .8); x.lineTo(0, r * .8); x.stroke(); break;
+    case 'kelopak': x.rotate(p.rot); x.scale(1, .62); x.beginPath(); x.moveTo(0, -r); x.bezierCurveTo(r, -r * .6, r, r * .8, 0, r); x.bezierCurveTo(-r, r * .8, -r, -r * .6, 0, -r); x.fill(); break;
+    case 'sakura': x.rotate(p.rot); for (let k = 0; k < 5; k++) { x.rotate(1.2566); x.beginPath(); x.ellipse(0, -r * .55, r * .42, r * .62, 0, 0, 6.2832); x.fill(); }
+      x.globalAlpha = p.a; x.fillStyle = '#FDE68A'; x.beginPath(); x.arc(0, 0, r * .16, 0, 6.2832); x.fill(); break;
+    case 'hati': x.rotate(Math.sin(t * p.sp + p.ph) * .35); x.beginPath(); x.moveTo(0, r * .4); x.bezierCurveTo(-r * 1.2, -r * .3, -r * .55, -r * 1.05, 0, -r * .45); x.bezierCurveTo(r * .55, -r * 1.05, r * 1.2, -r * .3, 0, r * .4); x.fill(); break;
+    case 'bintang': { const s = .25 + .75 * Math.abs(Math.sin(t * p.sp + p.ph)); x.globalAlpha = p.a * s; x.rotate(.785 * (p.ph > 3 ? 1 : 0)); x.beginPath();
+      x.moveTo(0, -r * s); x.quadraticCurveTo(r * .12, -r * .12, r * s, 0); x.quadraticCurveTo(r * .12, r * .12, 0, r * s); x.quadraticCurveTo(-r * .12, r * .12, -r * s, 0); x.quadraticCurveTo(-r * .12, -r * .12, 0, -r * s); x.fill(); break; }
+    case 'debu': { const s = .6 + .4 * Math.sin(t * p.sp * 2 + p.ph); x.globalAlpha = p.a * s; x.beginPath(); x.arc(0, 0, r, 0, 6.2832); x.fill(); x.globalAlpha = p.a * s * .25; x.beginPath(); x.arc(0, 0, r * 2.6, 0, 6.2832); x.fill(); break; }
+    case 'kupu': { x.rotate(p.ang + 1.5708); const f = .25 + .75 * Math.abs(Math.cos(t * 9 * p.sp + p.ph));
+      x.save(); x.scale(f, 1); x.beginPath(); x.ellipse(r * .75, -r * .35, r * .75, r * .55, -.4, 0, 6.2832); x.ellipse(r * .6, r * .5, r * .5, r * .38, .5, 0, 6.2832); x.fill(); x.restore();
+      x.save(); x.scale(-f, 1); x.beginPath(); x.ellipse(r * .75, -r * .35, r * .75, r * .55, -.4, 0, 6.2832); x.ellipse(r * .6, r * .5, r * .5, r * .38, .5, 0, 6.2832); x.fill(); x.restore();
+      x.globalAlpha = p.a; x.fillStyle = '#3B2A4A'; x.beginPath(); x.ellipse(0, 0, r * .1, r * .55, 0, 0, 6.2832); x.fill(); break; }
+    case 'bokeh': { const g = x.createRadialGradient(0, 0, 0, 0, 0, r); g.addColorStop(0, p.col); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.beginPath(); x.arc(0, 0, r, 0, 6.2832); x.fill(); break; }
+    case 'kunang': { const s = .35 + .65 * Math.abs(Math.sin(t * p.sp + p.ph)); const g = x.createRadialGradient(0, 0, 0, 0, 0, r * 2.4); g.addColorStop(0, '#FEF9C3'); g.addColorStop(.35, p.col); g.addColorStop(1, 'rgba(255,255,255,0)'); x.globalAlpha = p.a * s; x.fillStyle = g; x.beginPath(); x.arc(0, 0, r * 2.4, 0, 6.2832); x.fill(); break; }
+    case 'gelembung': x.lineWidth = 1.2; x.beginPath(); x.arc(0, 0, r, 0, 6.2832); x.stroke(); x.globalAlpha = p.a * .18; x.fill();
+      x.globalAlpha = p.a * .9; x.strokeStyle = '#fff'; x.lineWidth = 1.6; x.beginPath(); x.arc(0, 0, r * .68, 3.5, 4.5); x.stroke(); break;
+    case 'konfeti': x.rotate(p.rot); x.scale(1, Math.cos(t * 4 * p.sp + p.ph)); x.fillRect(-r, -r * .5, r * 2, r); break;
+  }
+  x.restore();
+}
+function fxFrame(now) {
+  if (!FX.on) return;
+  FX.raf = requestAnimationFrame(fxFrame);
+  const dt = Math.min(.05, (now - (FX.last || now)) / 1000); FX.last = now;
+  const t = (now - FX.t0) / 1000, c = FXC[FX.kind], x = FX.ctx, W = FX.W, H = FX.H;
+  x.clearRect(0, 0, W, H);
+  FX.ps.forEach((p, i) => {
+    if (c.mode === 'fall') { p.y += p.vy * dt; p.x += (p.vx + Math.sin(t * p.sp + p.ph) * c.sway) * dt; p.rot += p.vr * dt; if (p.y > H + 30 || p.x < -40 || p.x > W + 40) FX.ps[i] = fxSpawn(i, false), FX.ps[i].x = rnd(0, W); }
+    else if (c.mode === 'rise') { p.y -= p.vy * dt; p.x += (p.vx * .4 + Math.sin(t * p.sp + p.ph) * c.sway) * dt; if (p.y < -60) FX.ps[i] = fxSpawn(i, false), FX.ps[i].x = rnd(0, W); }
+    else if (c.mode === 'wander') { p.turn += rnd(-2, 2) * dt; p.turn = Math.max(-1.6, Math.min(1.6, p.turn)); p.ang += p.turn * dt; p.x += Math.cos(p.ang) * p.vy * dt; p.y += Math.sin(p.ang) * p.vy * dt;
+      if (p.x < -30) p.x = W + 20; else if (p.x > W + 30) p.x = -20; if (p.y < -30) p.y = H + 20; else if (p.y > H + 30) p.y = -20; }
+    fxDraw(x, p, t);
+  });
+}
+function fxStop() {
+  FX.on = false; cancelAnimationFrame(FX.raf); FX.raf = 0;
+  if (FX.ctx && FX.W) FX.ctx.clearRect(0, 0, FX.W, FX.H);
+  FX.ps = []; window.removeEventListener('resize', fxSize); document.removeEventListener('visibilitychange', fxVis); FX.cv = null;
+}
+function fxVis() { if (!FX.cv) return; if (document.hidden) { FX.on = false; cancelAnimationFrame(FX.raf); } else if (!FX.on) { FX.on = true; FX.last = 0; FX.raf = requestAnimationFrame(fxFrame); } }
+function fxStart(cv, kind, c1, c2) {
+  fxStop();
+  if (!cv || !FXC[kind] || REDUCED()) return;
+  FX.cv = cv; FX.ctx = cv.getContext('2d'); FX.kind = kind;
+  FX.cols = kind === 'konfeti' ? [c1, c2, '#F59E0B', '#EC4899', '#10B981', '#6366F1'] : kind === 'daun' ? [c1, c2, '#65A30D'] : [c2, c1];
+  fxSize(); if (!FX.W || !FX.H) return;
+  FX.ps = Array.from({ length: matchMedia('(max-width:480px)').matches ? Math.ceil(FXC[kind].n * .8) : FXC[kind].n }, (_, i) => fxSpawn(i, true));
+  FX.t0 = performance.now(); FX.last = 0; FX.on = true;
+  window.addEventListener('resize', fxSize); document.addEventListener('visibilitychange', fxVis);
+  FX.raf = requestAnimationFrame(fxFrame);
+}
+
+// ── Gulir otomatis pelan setelah "Buka Undangan"; berhenti saat tamu menyentuh/menggulir sendiri ──
+const AS = { raf: 0, on: false, y: 0, acc: 0, last: 0 };
+const AS_EVT = ['pointerdown', 'touchstart', 'wheel', 'keydown', 'focusin'];
+function autoScrollStop() {
+  if (!AS.on) return; AS.on = false; cancelAnimationFrame(AS.raf); AS_EVT.forEach(e => window.removeEventListener(e, autoScrollStop, true));
+}
+function autoScrollStart(speed = 52) {
+  autoScrollStop(); if (REDUCED()) return;
+  AS.on = true; AS.y = window.scrollY; AS.acc = 0; AS.last = 0;
+  AS_EVT.forEach(e => window.addEventListener(e, autoScrollStop, { capture: true, passive: true }));
+  const step = now => {
+    if (!AS.on) return;
+    const dt = Math.min(.05, (now - (AS.last || now)) / 1000); AS.last = now;
+    if (Math.abs(window.scrollY - AS.y) > 3) { autoScrollStop(); return; }          // tamu menggulir sendiri (mis. tarik scrollbar)
+    AS.acc += speed * dt; const whole = Math.floor(AS.acc);                           // gulir per piksel utuh (pecahan ditabung)
+    if (whole >= 1) { AS.acc -= whole; window.scrollBy(0, whole); AS.y = window.scrollY; }
+    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) { autoScrollStop(); return; }
+    AS.raf = requestAnimationFrame(step);
+  };
+  AS.raf = requestAnimationFrame(step);
+}
+
+// ── Musik latar: berkas Drive diambil lewat API lalu diputar dari Blob (tautan uc?export=download sering ditolak <audio>) ──
+const MUS = { key: '', url: '', pr: null };
+function driveId(u) { const m = /[?&]id=([\w-]{15,})/.exec(u) || /\/d\/([\w-]{15,})/.exec(u); return m ? m[1] : ''; }
+function musikLoad(slug, url) {
+  if (!url) return Promise.reject(new Error('Belum ada musik.'));
+  if (MUS.key === url && MUS.pr) return MUS.pr;
+  MUS.key = url; MUS.url = '';
+  MUS.pr = (async () => {
+    const id = driveId(url);
+    if (!id || !/drive\.google\.com|googleusercontent\.com/.test(url)) return url;      // tautan biasa (.mp3 di hosting lain): langsung
+    const ck = '/__musik/' + id;
+    try { if (window.caches) { const c = await caches.open('kk-musik'); const hit = await c.match(ck); if (hit) return (MUS.url = URL.createObjectURL(await hit.blob())); } } catch (e) { /* tanpa cache */ }
+    const d = await rpc('api_musik', slug);
+    const bin = atob(d.b64), u8 = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+    const blob = new Blob([u8], { type: d.mime || 'audio/mpeg' });
+    try { if (window.caches) { const c = await caches.open('kk-musik'); await c.put(ck, new Response(blob)); } } catch (e) { /* tanpa cache */ }
+    return (MUS.url = URL.createObjectURL(blob));
+  })();
+  MUS.pr.catch(() => { MUS.key = ''; MUS.pr = null; });
+  return MUS.pr;
+}
+/** Siapkan <audio id="bgm"> (unduh di latar). Resolve true bila siap diputar. */
+function ivMusikSiap() {
+  const bgm = $('#bgm'), a = IV.d && IV.d.acara;
+  if (!bgm || !a || !a.url_musik) return Promise.resolve(false);
+  if (bgm.dataset.ready === a.url_musik) return Promise.resolve(true);
+  return musikLoad(a.slug, a.url_musik).then(u => { bgm.src = u; bgm.load(); bgm.dataset.ready = a.url_musik; return true; }).catch(() => false);
+}
+async function ivMusikPlay(silent) {
+  const m = $('#bgm'), b = $('[data-iv="music"]'); if (!m) return;
+  IV.want = true; if (b) b.classList.add('load');
+  const ok = await ivMusikSiap();
+  if (b) b.classList.remove('load');
+  if (!IV.want) return;
+  if (!ok) { if (!silent) toast('Musik gagal dimuat. Periksa koneksi lalu ketuk tombol musik.', 'warn'); return; }
+  try { await m.play(); if (b) b.classList.add('on'); }
+  catch (e) {                                                  // peramban menolak putar otomatis: coba lagi pada sentuhan berikutnya
+    const again = () => { if (IV.want && m.paused) m.play().then(() => { const bb = $('[data-iv="music"]'); if (bb) bb.classList.add('on'); }).catch(() => {}); };
+    document.addEventListener('pointerup', again, { once: true });
+    if (!silent) toast('Ketuk tombol musik untuk memutar.', 'warn');
+  }
+}
+function ivMusikToggle(el) {
+  const m = $('#bgm'); if (!m) return;
+  if (!m.paused) { IV.want = false; m.pause(); el.classList.remove('on'); return; }
+  if (!m.dataset.ready) toast('Memuat musik…', 'ok', { ms: 2500 });
+  ivMusikPlay(false);
+}
 
 // ════════════════════════════════════════════════════════════
 // BAGIAN 35: MULAI
