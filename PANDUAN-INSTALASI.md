@@ -2,7 +2,7 @@
 
 Undangan digital pernikahan dengan **frontend statis** (HTML/CSS/JS di GitHub Pages) dan **backend REST API** di Google Apps Script. Data tetap di Google Sheets + Google Drive milik akun Anda.
 
-Versi 2.1.0 · 10 sheet (sama dengan v1, data lama tetap bisa dipakai) · tanpa iframe, tanpa `google.script.run`
+Versi 2.2.0 · 10 sheet (sama dengan v1, data lama tetap bisa dipakai) · tanpa iframe, tanpa `google.script.run`
 
 ---
 
@@ -57,6 +57,11 @@ Tidak ada berkas `.gs` di dalam ZIP, dan memang tidak boleh ada.
 
 ### Memperbarui backend tanpa mengubah URL
 Setelah mengganti isi `Kode.gs`: **Deploy → Kelola deployment → ✏ → Versi: Versi baru → Deploy**. Jangan pilih "Deployment baru" karena itu menghasilkan URL baru.
+
+### Memperbarui dari v2.1.x ke v2.2.0 (pilihan zona waktu WIB / WITA / WIT)
+1. **Backend**: ganti isi `Kode.gs` dengan yang baru, lalu jalankan fungsi `setup` **sekali lagi** (menambah kolom `zona_waktu` pada sheet Acara; data tidak berubah). Terakhir **Deploy → Kelola deployment → ✏ → Versi baru → Deploy**.
+2. **Frontend**: timpa `index.html`, `css/style.css`, dan `js/app.js` (**jangan** `js/config.js`), lalu `git add .` → `git commit -m "v2.2.0"` → `git push`.
+3. **Pilih zona**: menu **Data Acara → Zona waktu acara**, pilih WIB, WITA, atau WIT, lalu **Simpan**. Acara lama otomatis WIB sampai Anda mengubahnya. Zona ini dipakai untuk jam di undangan, hitung mundur, tombol Simpan ke kalender, pesan WhatsApp, dan tiket.
 
 ### Memperbarui dari v2.0.0 ke v2.1.0 (10 tema animasi, musik, gulir otomatis)
 1. **Backend**: ganti isi `Kode.gs` dengan yang baru (hapus semua isi lama, tempel yang baru, simpan). Lalu jalankan fungsi `setup` **sekali lagi** (aman, data tidak berubah). Ini menambah kolom `efek` pada sheet Tema dan 6 tema baru (total 10). Terakhir **Deploy → Kelola deployment → ✏ → Versi baru → Deploy**.
@@ -115,7 +120,7 @@ Setelah mengganti isi `Kode.gs`: **Deploy → Kelola deployment → ✏ → Vers
    ```bash
    git init
    git add .
-   git commit -m "KisahKu v2.1.0"
+   git commit -m "KisahKu v2.2.0"
    git branch -M main
    git remote add origin https://github.com/USERNAME/kisahku.git
    git push -u origin main
