@@ -3,10 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!--OG-->
   <title>KisahKu — Undangan Digital</title>
+  <meta name="description" content="KisahKu — undangan digital pernikahan, RSVP, dan buku tamu QR.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Undangan Pernikahan">
+  <meta property="og:description" content="Tanpa Mengurangi Rasa Hormat. Kami Bermaksud Mengundang Bapak/Ibu/Saudara/i, Pada Acara Pernikahan Kami">
+  <!--/OG-->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <meta name="theme-color" content="#0F766E">
-  <meta name="description" content="KisahKu — undangan digital pernikahan, RSVP, dan buku tamu QR.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -34,7 +39,7 @@
     // Terapkan tema tersimpan sebelum render pertama (tanpa kedip)
     try { var t = localStorage.getItem('kk_theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
   </script>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=2.3.1">
 </head>
 <body>
   <!-- Splash awal (hilang begitu data lokal / data tersisip siap) -->
@@ -93,6 +98,6 @@
   <div id="tip" role="tooltip"></div>
   <audio id="bgm" preload="none" loop></audio>
 
-  <script src="js/app.js?v=2.2.2"></script>
+  <script src="js/app.js?v=2.3.1"></script>
 </body>
 </html>

@@ -331,7 +331,13 @@ table.tbl { width: 100%; border-collapse: separate; border-spacing: 0; font-size
 .theme-prev { height: 84px; border-radius: var(--r); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; margin-bottom: 10px; overflow: hidden; }
 .code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; background: var(--surface-hover); border: 1px solid var(--border); border-radius: var(--r-sm); padding: 2px 6px; word-break: break-all; }
 .tbl .code { white-space: nowrap; word-break: normal; }
-.wa-prev { white-space: pre-wrap; background: #DCF8C6; color: #111; border-radius: 12px 12px 12px 2px; padding: 12px 14px; font-size: 13px; line-height: 19px; box-shadow: 0 1px 1px rgba(0,0,0,.08); }
+.wa-bub { background: #DCF8C6; color: #111; border-radius: 12px 12px 12px 2px; padding: 4px; max-width: 360px; box-shadow: 0 1px 1px rgba(0,0,0,.08); }
+.wa-prev { white-space: pre-wrap; overflow-wrap: anywhere; padding: 8px 10px 10px; font-size: 14px; line-height: 20px; }
+.wa-prev u { color: #027EB5; } .wa-prev code { font: 12.5px/19px ui-monospace, Menlo, Consolas, monospace; background: rgba(0,0,0,.07); border-radius: 4px; padding: 1px 3px; }
+.wa-card { background: rgba(0,0,0,.06); border-radius: 9px; overflow: hidden; }
+.wa-card img { display: block; width: 100%; aspect-ratio: 1200/630; object-fit: cover; }
+.wa-card-t { display: flex; flex-direction: column; gap: 3px; padding: 8px 10px; font-size: 13px; line-height: 18px; }
+.wa-card-t b { font-size: 14px; } .wa-card-t span { color: #54656F; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } .wa-card-t small { color: #54656F; }
 .steps { counter-reset: s; display: flex; flex-direction: column; gap: 12px; padding: 0; margin: 0; list-style: none; }
 .steps li { counter-increment: s; display: flex; gap: 12px; }
 .steps li::before { content: counter(s); flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--mint); color: var(--on-mint); font: 700 13px/28px var(--f-h); text-align: center; }
