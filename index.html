@@ -29,6 +29,7 @@
             body: JSON.stringify({ action: 'public', token: '', payload: { slug: slug, kode: (q.get('to') || '').trim() } }) }).then(function (r) { return r.json(); });
           window.__PRE.catch(function () {});
         } else if (!localStorage.getItem('kk_token')) {
+          window.__BERANDA = !q.has('masuk');   // pengunjung baru → halaman depan 3D; tombol Masuk membuka ?masuk
           var t = +sessionStorage.getItem('kk_warm') || 0;
           if (Date.now() - t > 240000) { sessionStorage.setItem('kk_warm', Date.now()); fetch(u + '?w=1', { mode: 'no-cors' }).catch(function () {}); }
         }
@@ -50,6 +51,9 @@
     <div class="spinner" aria-hidden="true"></div>
     <span class="muted small">Memuat KisahKu…</span>
   </div>
+
+  <!-- ═══ VIEW 0: Halaman depan 3D (diisi js/beranda.js, hanya untuk pengunjung yang belum masuk) ═══ -->
+  <div id="view-beranda" class="view" hidden></div>
 
   <!-- ═══ VIEW 1: Undangan Tamu (publik) ═══ -->
   <div id="view-invite" class="view inv" hidden></div>
@@ -98,6 +102,10 @@
   <div id="tip" role="tooltip"></div>
   <audio id="bgm" preload="none" loop></audio>
 
-  <script src="js/app.js?v=2.3.3"></script>
+  <script>
+    // Berkas halaman depan hanya diunduh bila memang ditampilkan; undangan tamu dan dashboard tidak ikut memuatnya.
+    if (window.__BERANDA) ['isi-panggung', 'beranda'].forEach(function (n) { var s = document.createElement('script'); s.src = 'js/' + n + '.js?v=2.4.0'; s.async = false; document.body.appendChild(s); });
+  </script>
+  <script src="js/app.js?v=2.4.0"></script>
 </body>
 </html>
