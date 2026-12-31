@@ -384,6 +384,8 @@ table.tbl { width: 100%; border-collapse: separate; border-spacing: 0; font-size
   background: var(--ibg); color: var(--itx); font-family: var(--ifb); min-height: 100vh; }
 .inv-wrap { max-width: 480px; margin: 0 auto; background: var(--ibg); box-shadow: 0 8px 32px rgba(15,118,110,.08); min-height: 100vh; position: relative; overflow: hidden; padding-bottom: 96px; }
 .inv h2 { font-family: var(--f-h); color: var(--itx); font-size: 20px; line-height: 28px; text-align: center; }
+.inv-salam p { margin: 0; color: var(--imt); line-height: 24px; text-wrap: balance; }
+.inv-salam .s { font: 700 19px/28px var(--ifb); color: var(--itx); margin-bottom: 6px; }
 .inv .disp { font-family: var(--ifd); font-style: italic; font-weight: 600; letter-spacing: -.25px; }
 .inv .muted { color: var(--imt); }
 .inv-sec { padding: 40px 20px; display: flex; flex-direction: column; gap: 20px; }
